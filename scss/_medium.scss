@@ -1,0 +1,48 @@
+header {
+    padding: 1rem 1.5rem;
+}
+
+.logo {
+    width: 60px;
+    height: 60px;
+}
+
+.company-name {
+    font-size: 1.75rem;
+}
+
+main {
+    padding: 1.75rem 1.5rem 2.5rem;
+}
+
+.page-title {
+    font-size: 1.9rem;
+}
+
+.menu-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 1.5rem;
+}
+
+.footer-wrapper {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: flex-start;
+    text-align: left;
+    flex-wrap: wrap;
+    gap: 2rem;
+}
+
+.footer-info {
+    flex: 1 1 220px;
+}
+
+.social {
+    flex: 1 1 260px;
+    justify-content: center;
+}
+
+.footer-address {
+    flex: 1 1 220px;
+    text-align: right;
+}
